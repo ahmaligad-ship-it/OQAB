@@ -2,10 +2,10 @@
 
 متصفح أندرويد عربي خفيف، فيه مساعد ذكاء اصطناعي (Gemini) يفهم الأوامر بالعربي وينفّذها داخل الصفحة خطوة بخطوة، وتصدير نص الصفحة إلى ملف TXT.
 
-- **الإصدار:** 0.4.69 (versionCode 88)
-- **اسم الحزمة:** `com.ahmadgad.naqi`
+- **الإصدار:** 0.4.70-side (versionCode 89)
+- **اسم الحزمة:** `com.ahmadgad.naqi.side` (نسخة جانبية تُثبَّت بجانب تطبيق OQAB الأساسي)
 - **أندرويد:** 8.0 وأحدث (minSdk 26، targetSdk 36)
-- **حجم الـAPK:** نحو 3.1 ميجابايت
+- **حجم الـAPK:** 3,101,327 بايت (نحو 3.1 ميجابايت)
 - **التحميل:** ملف APK موقّع من صفحة Releases في هذا المستودع
 - **الكود المصدري:** غير منشور
 
@@ -61,7 +61,7 @@
 3. افتح OQAB.
 4. للمساعد فقط: افتح الإعدادات، ألصق مفتاح Gemini API، اضغط حفظ. المفتاح اختياري، والمتصفح يعمل بدونه.
 
-كل الإصدارات تُوقّع بنفس مفتاح النشر، فالتحديث الجديد يثبت فوق القديم بدون حذف التطبيق.
+كل الإصدارات تُوقّع بنفس مفتاح النشر، فالتحديث الجديد يثبت فوق القديم بدون حذف التطبيق. النسخة الجانبية (`side`) بحزمة مختلفة، فتُثبَّت بجانب التطبيق الأساسي وتُحدَّث فوق النسخ الجانبية السابقة.
 
 ## التحقق من التوقيع
 شهادة التوقيع SHA-256:
@@ -73,7 +73,7 @@
 للفحص على جهاز كمبيوتر:
 
 ```
-apksigner verify --print-certs OQAB-0.4.69.apk
+apksigner verify --print-certs OQAB-0.4.70-side_0_o619.apk
 ```
 
 ## ملاحظات وحدود
@@ -82,6 +82,9 @@ apksigner verify --print-certs OQAB-0.4.69.apk
 - بعض المواقع تقاوم تغيير الخط أو الألوان، خصوصًا التي تعتمد على أنماط داخلية صارمة.
 - تصدير النص يمرّ على الصفحة ويجمع المحتوى أثناء التمرير، والصفحات التي تحمّل محتواها عند النزول تُجمع وهي تُحمَّل.
 - الحد الأقصى لنص الصفحة 20 مليون حرف، وللملف 50 ميجابايت.
+
+## آخر تحديث: 0.4.70-side
+- نسخة جانبية بحزمة `com.ahmadgad.naqi.side`، تُثبَّت بجانب تطبيق OQAB الأساسي. موقّعة بنفس مفتاح النشر مثل 0.4.69.
 
 ## آخر تحديث: 0.4.69
 - إزالة صفحة محاكي X من التطبيق، وبلاطتها من صفحة البداية. الباقي زي 0.4.68 بالحرف.
@@ -93,8 +96,8 @@ apksigner verify --print-certs OQAB-0.4.69.apk
 
 A lightweight Arabic-first Android browser with a built-in Gemini assistant that follows Arabic instructions inside the page, step by step, and exports page text to TXT.
 
-- **Version:** 0.4.69 (versionCode 88)
-- **Package:** `com.ahmadgad.naqi`
+- **Version:** 0.4.70-side (versionCode 89)
+- **Package:** `com.ahmadgad.naqi.side` (side variant, installs alongside the main OQAB app)
 - **Android:** 8.0 and newer (minSdk 26, targetSdk 36)
 - **APK size:** about 3.1 MB
 - **Download:** signed APK from the Releases page of this repository
@@ -130,7 +133,7 @@ A lightweight Arabic-first Android browser with a built-in Gemini assistant that
 3. Open OQAB.
 4. For the assistant only: open Settings, paste a Gemini API key, save. The browser works without a key.
 
-All releases are signed with the same key, so updates install over the previous version.
+All releases are signed with the same key, so updates install over the previous version. The side variant uses a different package, so it installs alongside the main app and updates over previous side installs.
 
 ## Signature
 Certificate SHA-256:
